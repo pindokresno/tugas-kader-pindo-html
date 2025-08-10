@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biodata Pindo Kresno</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #4facfe, #00f2fe);
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    nav {
+      background-color: #006400;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: white;
+      margin-left: 15px;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: yellow;
+    }
+    .container {
+      background-color: white;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 20px;
+      border-radius: 10px;
+    }
+    h1, h2 {
+      text-align: center;
+      color: #006400;
+    }
+    .profile {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .profile-info {
+      max-width: 600px;
+      margin: auto;
+    }
+    ul {
+      margin-left: 20px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 20px;
+    }
+    table, th, td {
+      border: 1px solid #333;
+    }
+    th, td {
+      padding: 10px;
+      text-align: center;
+    }
+    th {
+      background-color: #006400;
+      color: white;
+    }
+    footer {
+      text-align: center;
+      padding: 10px;
+      background-color: #006400;
+      color: white;
+    }
+    @media (max-width: 600px) {
+      table, thead, tbody, th, td, tr {
+        display: block;
+        width: 100%;
+      }
+      th {
+        display: none;
+      }
+      td {
+        border: none;
+        padding: 8px;
+        border-bottom: 1px solid #ddd;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div><strong>Pindo Website</strong></div>
+    <div>
+      <a href="#about">Tentang Saya</a>
+      <a href="#pengalaman">Pengalaman</a>
+      <a href="#pendidikan">Pendidikan</a>
+      <a href="#kontak">Kontak</a>
+    </div>
+  </nav>
+
+  <!-- Container -->
+  <div class="container">
+
+    <!-- Biodata Diri -->
+    <section class="profile" id="about">
+      <div class="profile-info">
+        <h1>Pindo Kresno</h1>
+        <p>Saya adalah pelajar yang tertarik dalam pengembangan web dan teknologi digital.</p>
+      </div>
+    </section>
+
+    <!-- Pengalaman -->
+    <section id="pengalaman">
+      <h2>Pengalaman</h2>
+      <ul>
+        <li>Anggota OSIS di sekolah</li>
+        <li>Peringkat 2 lomba desain baju tingkat sekolah</li>
+        <li>Panitia acara sekolah & pelatihan digital</li>
+      </ul>
+    </section>
+
+    <!-- Pendidikan -->
+    <section id="pendidikan">
+      <h2>Pendidikan</h2>
+      <table>
+        <tr>
+          <th>Tahun</th>
+          <th>Institusi</th>
+          <th>Keterangan</th>
+        </tr>
+        <tr>
+          <td>2012 - 2018</td>
+          <td>SD Negeri Babelan Kota 01</td>
+          <td>Lulus</td>
+        </tr>
+        <tr>
+          <td>2018 - 2021</td>
+          <td>SMP Negeri 05 Babelan</td>
+          <td>Lulus</td>
+        </tr>
+        <tr>
+          <td>2021 - 2024</td>
+          <td>SMA Taman Harapan 1</td>
+          <td>Jurusan MIPA</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- Kontak -->
+    <section id="kontak">
+      <h2>Kontak</h2>
+      <ul>
+        <li>Nomor Telepon: 085891081241</li>
+        <li>Instagram: <a href="https://instagram.com/pkrsn_" target="blank">@pkrsn</a></li>
+        <li>Email: pindokresn06@gmail.com</li>
+      </ul>
+    </section>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Pindo Kresno - Tugas Biodata HTML & CSS
+  </footer>
+
+</body>
+</html>
